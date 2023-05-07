@@ -32,7 +32,7 @@ The mod is currently only available for Forge. It can be downloaded on such plat
 
 ## Who is working on the mod? 💻
 
-**TANC57** - Owner *(Actually the only developer)*
+- **TANC57** - Owner *(Actually the only developer)*
 
 > Note: This mod was created using [MCreator](https://mcreator.net/) and [Blockbench](https://www.blockbench.net/) software
 
