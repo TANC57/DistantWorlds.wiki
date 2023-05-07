@@ -30,7 +30,7 @@ The mod is currently only available for Forge. It can be downloaded on such plat
 - [ ] You are not allowed to redistribute or re-upload this mod to other platforms
 - [ ] You can't decompile the code or reuse the original assets
 
-## Who is working on the mod? 💻
+## Who's working on the mod? 💻
 
 - **TANC57** - Owner *(Actually the only developer)*
 
