@@ -1,4 +1,5 @@
-## Garhenna `distant_worlds:garhenna`
+## Garhenna
+ID: `distant_worlds:garhenna`
 
 A dark subterranean dimension, where your path will be slightly illuminated by the dim lights of local natural lamps.
 
