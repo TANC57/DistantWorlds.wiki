@@ -39,11 +39,19 @@ The mod is currently only available for Forge. It can be downloaded on such plat
 > Note: This mod was created using [MCreator](https://mcreator.net/) and [Blockbench](https://www.blockbench.net/) software
 
 ---
+## Information ingame
+Each player receives a Distant Worlds Book upon entering the world for the first time. Garhenna Book will receive new entries as you explore and travel. Use these books to learn all the information you need to start your journey.
+
+> Note: Both books can be crafted or traded with villagers.
+<img src="https://github.com/TANC57/DistantWorlds/assets/73794506/c789c103-5881-4d70-b839-68a40cbed7ee"  width="40%">
+<img src="https://github.com/TANC57/DistantWorlds/assets/73794506/3b44fd3f-b097-469e-812b-c46728d5a366"  width="40%">
+
+---
 ## How to contact? 📝
 
 If you still have questions, you can contact me here:
 
-- Discord DM (TANC57#2094)
+- Discord DM (@tanc57)
 - [My Discord server](https://discord.gg/PmYRE6Y)
 - [YouTube](https://youtube.com/channel/UCk6AzWF7uAlq1GteoohfDCQ)
 - [GitHub](https://github.com/TANC57)
